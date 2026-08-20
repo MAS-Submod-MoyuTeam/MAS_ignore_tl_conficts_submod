@@ -69,7 +69,7 @@ init -990 python:
         store.mas_submod_utils.Submod(
             author="P",
             name="Ignore Translation Conflicts",
-            version="1.0.0",
+            version="1.0.1",
             description="自动忽略 Ren'Py 字符串翻译重复注册冲突，避免冲突翻译文件导致启动报错。"
         )
     except Exception as _mas_itc_reg_error:
