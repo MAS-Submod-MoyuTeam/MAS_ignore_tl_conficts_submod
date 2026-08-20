@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 init -999 python in mas_ignore_translation_conflicts:
-    VERSION = "1.0.0"
+    VERSION = "1.0.1"
     LOG_PREFIX = "[IgnoreTranslationConflicts] "
 
     try:
@@ -16,7 +16,7 @@ init -999 python in mas_ignore_translation_conflicts:
                 submod_log = getattr(submod_utils, "submod_log", None)
 
                 if submod_log is not None:
-                    submod_log.info(LOG_PREFIX + message)
+                    submod_log.debug(LOG_PREFIX + message)
                     return
 
         except Exception:
